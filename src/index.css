@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #6B4F3A;
+  --bg-primary-dark: #4E3727;
+  --bg-primary2: #FBF7F2;
+  --bg-surface: #F3EAE0;
+  --bg-blush: #F7ECE6;
+  --bg-espresso: #261B16;
+  --bg-footer: #1B120E;
+  --accent-gold: #C28A68;
+  --border-warm: #E8DDD1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+/* Custom Swiper Styling for Hero Showcase */
+.hero-swiper .swiper-pagination {
+  bottom: 20px !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+  transition: all 0.3s ease;
+  margin: 0 !important;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+  width: 28px;
+  border-radius: 9999px;
+  background: #ffffff;
+}
+
+/* Hide scrollbars for horizontal category chips on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
