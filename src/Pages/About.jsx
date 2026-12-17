@@ -71,16 +71,16 @@ const About = () => {
         </section>
 
         {/* Story Section */}
-        <section className="w-full py-14 sm:py-20">
-          <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <div className="relative">
-              <div className="absolute -inset-2.5 rounded-3xl border border-[#C28A68]/35 translate-x-2 translate-y-2 pointer-events-none" />
+        <section className="w-full py-12 sm:py-18 lg:py-20">
+          <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div className="relative px-2 sm:px-0">
+              <div className="absolute -inset-2 sm:-inset-2.5 rounded-3xl border border-[#C28A68]/35 translate-x-2 translate-y-2 pointer-events-none" />
               <img
                 src={About1}
                 alt="Heart Beauty Salon Care"
-                className="relative w-full h-[360px] sm:h-[460px] object-cover rounded-3xl shadow-md"
+                className="relative w-full h-[330px] sm:h-[450px] object-cover rounded-3xl shadow-md"
               />
-              <div className="absolute -bottom-5 right-4 sm:right-6 bg-white border border-[#E8DDD1] shadow-xl rounded-2xl px-5 py-4">
+              <div className="absolute -bottom-4 right-4 sm:right-6 bg-white border border-[#E8DDD1] shadow-xl rounded-2xl px-4 py-3 sm:px-5 sm:py-4">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-[#F3EAE0] flex items-center justify-center text-[#6B4F3A]">
                     <FaHeart />
@@ -116,17 +116,17 @@ const About = () => {
                 touches.
               </p>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-7 grid grid-cols-2 sm:flex sm:flex-wrap gap-3">
                 <NavLink
                   to="/services"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#6B4F3A] hover:bg-[#4E3727] text-white text-sm font-medium transition-all duration-200"
+                  className="salon-btn inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-full bg-[#6B4F3A] hover:bg-[#4E3727] text-white text-xs sm:text-sm font-medium"
                 >
                   <span>Explore Services</span>
                   <FaArrowRight className="text-xs" />
                 </NavLink>
                 <NavLink
                   to="/contact"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#261B16] text-[#261B16] hover:bg-[#261B16] hover:text-white text-sm font-medium transition-all duration-200"
+                  className="salon-btn inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3 rounded-full border border-[#261B16] text-[#261B16] hover:bg-[#261B16] hover:text-white text-xs sm:text-sm font-medium"
                 >
                   <span>Book a Visit</span>
                 </NavLink>
@@ -136,8 +136,8 @@ const About = () => {
         </section>
 
         {/* Core Values */}
-        <section className="w-full py-14 sm:py-20 bg-[#F3EAE0]/70 border-y border-[#E8DDD1]">
-          <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="w-full py-12 sm:py-18 lg:py-20 bg-[#F3EAE0]/70 border-y border-[#E8DDD1]">
+          <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8">
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-xs sm:text-sm uppercase tracking-[3.5px] text-[#6B4F3A] font-semibold">
                 Why Heart Beauty
@@ -157,9 +157,9 @@ const About = () => {
                 return (
                   <div
                     key={idx}
-                    className="p-6 rounded-2xl bg-white border border-[#E8DDD1] text-center hover:shadow-md transition-all duration-300"
+                    className="salon-card group p-5 sm:p-6 rounded-2xl bg-white border border-[#E8DDD1] text-center"
                   >
-                    <div className="w-12 h-12 mx-auto rounded-2xl bg-[#F3EAE0] text-[#6B4F3A] flex items-center justify-center text-xl">
+                    <div className="w-12 h-12 mx-auto rounded-2xl bg-[#F3EAE0] text-[#6B4F3A] group-hover:bg-[#6B4F3A] group-hover:text-white group-hover:scale-110 transition-all duration-300 flex items-center justify-center text-xl">
                       <Icon />
                     </div>
                     <h3 className="mt-4 text-xl font-serif font-semibold text-[#261B16]">
@@ -176,8 +176,8 @@ const About = () => {
         </section>
 
         {/* Philosophy */}
-        <section className="w-full py-14 sm:py-20">
-          <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+        <section className="w-full py-12 sm:py-18 lg:py-20">
+          <div className="max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-9 lg:gap-14 items-center">
             <div>
               <p className="text-xs sm:text-sm uppercase tracking-[3.5px] text-[#6B4F3A] font-semibold">
                 Our Philosophy
@@ -229,16 +229,16 @@ const About = () => {
               Treat yourself to a calming beauty experience at The Heart Beauty.
             </p>
 
-            <div className="mt-7 flex flex-wrap justify-center gap-3">
+            <div className="mt-7 flex flex-col sm:flex-row justify-center gap-3">
               <NavLink
                 to="/contact"
-                className="px-7 py-3 rounded-full bg-[#C28A68] hover:bg-[#b07958] text-white text-sm font-semibold transition-all duration-200"
+                className="salon-btn px-7 py-3.5 rounded-full bg-[#C28A68] hover:bg-[#b07958] text-white text-sm font-semibold"
               >
                 Book Appointment
               </NavLink>
               <NavLink
                 to="/gallery"
-                className="px-7 py-3 rounded-full border border-white/25 hover:bg-white/10 text-white text-sm font-medium transition-all duration-200"
+                className="salon-btn px-7 py-3.5 rounded-full border border-white/25 hover:bg-white/10 text-white text-sm font-medium"
               >
                 View Gallery
               </NavLink>

@@ -16,6 +16,7 @@
   html {
     scroll-behavior: smooth;
     font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1, h2, h3, .font-serif {
@@ -23,18 +24,28 @@
   }
 }
 
+@layer components {
+  .salon-card {
+    @apply transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-[#C28A68] hover:shadow-[0_18px_42px_rgba(107,79,58,0.12)] active:scale-[0.985];
+  }
+
+  .salon-btn {
+    @apply transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_24px_rgba(38,27,22,0.16)] active:scale-[0.96];
+  }
+}
+
 /* Custom Swiper Styling for Hero Showcase */
 .hero-swiper .swiper-pagination {
-  bottom: 20px !important;
+  bottom: 14px !important;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
 }
 
 .hero-swiper .swiper-pagination-bullet {
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   background: rgba(255, 255, 255, 0.55);
   opacity: 1;
   transition: all 0.3s ease;
@@ -42,12 +53,12 @@
 }
 
 .hero-swiper .swiper-pagination-bullet-active {
-  width: 28px;
+  width: 24px;
   border-radius: 9999px;
   background: #ffffff;
 }
 
-/* Hide scrollbars for horizontal category chips on mobile */
+/* Hide scrollbars for horizontal swipe strips on mobile */
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }

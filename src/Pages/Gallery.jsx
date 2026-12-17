@@ -99,7 +99,7 @@ const Gallery = () => {
                     setActiveCategory(cat);
                     setLightboxIndex(null);
                   }}
-                  className={`shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-200 cursor-pointer ${
+                  className={`shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-medium active:scale-95 transition-all duration-200 cursor-pointer ${
                     activeCategory === cat
                       ? "bg-[#261B16] text-white shadow-sm"
                       : "bg-white text-[#4E3727] border border-[#E8DDD1] hover:border-[#6B4F3A]"
@@ -113,7 +113,7 @@ const Gallery = () => {
         </section>
 
         {/* Gallery Grid */}
-        <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6">
+        <section className="w-full py-10 sm:py-16 lg:py-20 px-5 sm:px-6">
           <div className="max-w-[1240px] mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5">
               {visibleImages.map((item, index) => (
@@ -121,7 +121,7 @@ const Gallery = () => {
                   key={`${item.title}-${index}`}
                   type="button"
                   onClick={() => setLightboxIndex(index)}
-                  className="group relative overflow-hidden rounded-2xl bg-[#F3EAE0] aspect-[3/4] text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#6B4F3A]"
+                  className="salon-card group relative overflow-hidden rounded-2xl bg-[#F3EAE0] border border-[#E8DDD1] aspect-[3/4] text-left cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#6B4F3A]"
                 >
                   <img
                     src={item.image}
@@ -174,7 +174,7 @@ const Gallery = () => {
               href="https://www.instagram.com/_the_heart_beauty_/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 mt-7 px-7 py-3 rounded-full bg-white text-[#261B16] hover:bg-[#F3EAE0] text-sm font-semibold transition-all duration-200"
+              className="salon-btn inline-flex items-center gap-2 mt-7 px-7 py-3.5 rounded-full bg-white text-[#261B16] hover:bg-[#F3EAE0] text-sm font-semibold"
             >
               <FaInstagram />
               <span>Follow @_the_heart_beauty_</span>

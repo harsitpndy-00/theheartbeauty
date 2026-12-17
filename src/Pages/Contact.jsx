@@ -82,7 +82,7 @@ const Contact = () => {
 
       <main className="w-full bg-[#FBF7F2] pt-16 lg:pt-20 overflow-x-hidden">
         {/* Hero */}
-        <section className="w-full py-12 sm:py-16 lg:py-20 px-4 sm:px-6 bg-[#F3EAE0]/70 border-b border-[#E8DDD1]">
+        <section className="w-full py-10 sm:py-16 lg:py-20 px-5 sm:px-6 bg-[#F3EAE0]/70 border-b border-[#E8DDD1]">
           <div className="max-w-[850px] mx-auto text-center">
             <p className="text-xs sm:text-sm tracking-[3.5px] uppercase text-[#6B4F3A] font-semibold">
               Contact Us
@@ -98,10 +98,10 @@ const Contact = () => {
         </section>
 
         {/* Contact Grid */}
-        <section className="w-full py-12 sm:py-16 px-4 sm:px-6">
-          <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <section className="w-full py-10 sm:py-16 px-5 sm:px-6">
+          <div className="max-w-[1240px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-10">
             {/* Studio Details */}
-            <div className="lg:col-span-5 bg-[#261B16] text-[#FBF7F2] rounded-3xl p-7 sm:p-9 flex flex-col justify-between">
+            <div className="lg:col-span-5 bg-[#261B16] text-[#FBF7F2] rounded-3xl p-6 sm:p-9 flex flex-col justify-between shadow-lg">
               <div>
                 <p className="text-xs tracking-[3px] uppercase text-[#C28A68] font-semibold">
                   Visit The Studio
@@ -198,7 +198,7 @@ const Contact = () => {
             </div>
 
             {/* Contact / Appointment Form */}
-            <div className="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-10 border border-[#E8DDD1] shadow-sm">
+            <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-[#E8DDD1] shadow-sm">
               {submittedData ? (
                 <div className="h-full flex flex-col items-center justify-center text-center py-10 px-4">
                   <div className="w-16 h-16 rounded-full bg-[#F3EAE0] text-[#6B4F3A] flex items-center justify-center text-3xl">
@@ -368,7 +368,7 @@ const Contact = () => {
 
                     <button
                       type="submit"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#6B4F3A] hover:bg-[#4E3727] text-white text-sm font-semibold shadow-sm transition-all duration-200 cursor-pointer"
+                      className="salon-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#6B4F3A] hover:bg-[#4E3727] text-white text-sm font-semibold shadow-sm cursor-pointer"
                     >
                       <FaWhatsapp className="text-base text-[#25D366]" />
                       <span>Send Message on WhatsApp</span>
